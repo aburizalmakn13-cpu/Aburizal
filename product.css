@@ -1,0 +1,93 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Header */
+header {
+    background-color: #047857;
+    color: white;
+    padding: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+header nav a {
+    color: white;
+    margin-left: 16px;
+    text-decoration: none;
+}
+
+header nav a:hover {
+    text-decoration: underline;
+}
+body {
+    background-color: #f8fafc;
+    color: #333;
+}
+
+h2 {
+    text-align: center;
+    font-size: 36px;
+    margin: 40px 0;
+    color: #047857;
+    font-weight: bold;
+    text-shadow: 4px 4px 4px #aaa;
+}
+
+img {
+    border-radius: 8px;
+    margin-bottom: 10px;
+    width: 250px;
+    height: auto;
+    display: block;
+    margin: 0;
+
+}
+/* Menu Grid */
+.menu-grid {
+    text-align: center;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    padding: 40px;
+}
+.menu-card {
+    padding: 50px;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+}
+
+.menu-card h3 {
+    font-size: 30px;
+    margin-bottom: 10px;
+    text-align: center;
+    color: #047857;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+.menu-card p {
+    font-size: 20px;
+    color: #000000;
+    text-align: center;
+    margin-top: 10px;
+}
+
+/* Footer */
+footer {
+    margin-top: 60px;
+    text-align: center;
+    color: #666;
+    padding: 16px;
+}

@@ -1,0 +1,125 @@
+:root {
+    --primary-color: #f7b911;
+    --bg: #010101;
+
+}
+
+* {
+    font-family: 'poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: none;
+    border: none;
+    text-decoration: none;
+}
+
+body {
+    font-family: 'poppins', sans-serif;
+    background-color: white;
+    color: #000;
+}
+/* Beranda */
+h2 {
+    text-align: center;
+    font-size: 3rem;
+    margin-top: 8rem;
+    color: #000000;
+    font-weight: bold;
+    margin-bottom: 4rem;
+}
+
+img {
+    width: 350px;
+    height: auto;
+    margin-left: 800px;
+}
+p {
+    text-align: center;
+    color: #000;
+    font-size: 1.4rem;
+    line-height: 1.8;
+    margin-bottom: 1.5rem;
+}
+
+
+/* Navbar Start */
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1.4rem 7%;
+    background-color: #047857;
+    border-bottom: 1px solid #513c28;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+}
+
+.navbar .navbar-logo {
+    font-family: 'Tangerine', serif;
+    font-size: 2rem;
+    font-weight: bolder;
+    font-style: italic;
+    color: #fff;
+    text-shadow: 4px 4px 4px #aaa;
+}
+
+.navbar .navbar-logo span {
+    color: var(--primary-color);
+}
+
+.navbar .navbar-menu a {
+    font-size: 1.4rem;
+    color: #fff;
+    display: inline-block;
+    margin: 0 1rem;
+
+}
+
+.navbar .navbar-menu a:hover {
+    color: var(--primary-color);
+}
+
+.navbar .navbar-nav a {
+    font-size: 1.3rem;
+    color: #fff;
+    display: inline-block;
+    margin: 0 1rem;
+}
+
+.navbar .navbar-nav a:hover {
+    color: var(--primary-color);
+}
+
+.navbar .navbar-nav a::after {
+    content: '';
+    display: block;
+    padding-bottom: 0.5rem;
+    border-bottom: 0.1rem solid var(--primary-color);
+    transform: scaleX(0);
+    transition: 0.2s linear;
+}
+
+.navbar .navbar-nav a:hover::after {
+    transform: scaleX(0.5);
+}
+
+.navbar .navbar-extra a {
+    color: #fff;
+    font-size: 1.3rem;
+    margin: 0 0.5rem;
+}
+
+.navbar .navbar-extra a:hover {
+    color: var(--primary-color);
+}
+
+/* Footer */
+footer {
+    margin-top: 40px;
+    text-align: center;
+    color: #666;
+    padding: 16px;
+}
